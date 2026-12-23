@@ -31,5 +31,12 @@
     "prettier": "^3.9.6",
     "vite": "^6.3.5",
     "vite-plugin-node-polyfills": "^0.28.0"
+  },
+  "overrides": {
+    // eslint-plugin-jsx-a11y hasn't yet added eslint v10 as a working peer dependency, even though it is.
+    // TODO: this override can be removed in the future.
+    "eslint-plugin-jsx-a11y": {
+      "eslint": "$eslint"
+    }
   }
 }
