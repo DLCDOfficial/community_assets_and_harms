@@ -24,10 +24,6 @@ public/assets
 *.sln
 *.sw?
 
-# Package lock files
-yarn.lock
-package-lock.json
-
 # WSL Stuff
 *:Zone.Identifier
 
