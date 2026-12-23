@@ -30,6 +30,6 @@
     "papaparse": "^5.5.3",
     "prettier": "^3.9.6",
     "vite": "^6.3.5",
-    "vite-plugin-node-polyfills": "^0.24.0"
+    "vite-plugin-node-polyfills": "^0.28.0"
   }
 }
