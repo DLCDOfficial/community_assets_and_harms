@@ -24,7 +24,7 @@
     "@dsnp/parquetjs": "^1.8.7",
     "@eslint/js": "^8.57.1",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^9.1.2",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "globals": "^15.15.0",
     "papaparse": "^5.5.3",
