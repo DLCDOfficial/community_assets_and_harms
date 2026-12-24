@@ -11,6 +11,13 @@ updates:
     commit-message:
       prefix: 'deps'
       include: 'scope'
+    labels:
+      - 'dependencies'
+      - 'version-update'
+    ignore:
+      - dependency-name: '*'
+        update-types:
+          - 'version-update:semver-major'
     groups:
       production-dependencies:
         dependency-type: 'production'
@@ -27,3 +34,15 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+      day: 'monday'
+      time: '09:00'
+      timezone: 'America/Los_Angeles'
+    commit-message:
+      prefix: 'ci'
+    labels:
+      - 'dependencies'
+      - 'version-update'
+    groups:
+      github-actions:
+        patterns:
+          - '*'
