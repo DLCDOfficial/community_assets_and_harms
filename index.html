@@ -158,6 +158,12 @@
               <calcite-combobox-item-group label="Harms"></calcite-combobox-item-group>
             </calcite-combobox>
           </calcite-block>
+          
+
+          <!-- layers selection-->
+          <calcite-block collapsible heading="Layers" description="Toggle Map Layers" icon-start="layers">
+          <arcgis-layer-list visibility-appearance="checkbox"></arcgis-layer-list>
+          </calcite-block>
 
           <!-- screeners selection-->
           <calcite-block
@@ -209,7 +215,7 @@
 
       <!-- MAIN CONTENT (MAP) -->
       <calcite-panel>
-        <arcgis-map basemap="streets-vector" center="-120.70, 44.12" zoom="6">
+        <arcgis-map item-id="f9168570e452482b8880b5001b72917e" basemap="streets-vector" center="-120.70, 44.12" zoom="6">
           <arcgis-zoom position="top-right"></arcgis-zoom>
           <arcgis-basemap-toggle position="top-left"></arcgis-basemap-toggle>
         </arcgis-map>

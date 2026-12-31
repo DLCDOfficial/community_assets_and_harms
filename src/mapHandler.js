@@ -73,6 +73,7 @@ export function createHexLayer(uniqueHexes) {
 
   return new FeatureLayer({
     objectIdField: 'grid_id',
+    listMode: 'hide',
     opacity: hexLayerOpacity,
     popupEnabled: true,
     popupTemplate: {
@@ -93,6 +94,18 @@ export function createHexLayer(uniqueHexes) {
     renderer: generateRenderer(),
     source: graphics
   })
+}
+
+/**
+ * setup layer list widget by attaching mapView to
+ * arcgis-layer-list widget properties
+ * @param {mapView} view 
+ */
+export function setupMapLayerList(view) {
+  const arcgisLayerListWidget = document.querySelector('arcgis-layer-list');
+  arcgisLayerListWidget.componentOnReady().then(() => {
+    arcgisLayerListWidget.view = view;
+  });
 }
 
 /**
@@ -281,6 +294,7 @@ export async function loadCity(fileName) {
   hexStore = newHexStore
 
   view.map.add(hexLayer)
+  view.map.reorder(hexLayer, 0)
   hexLayer.when(() => view.goTo(hexLayer.fullExtent.expand(1.15)))
 
   refreshHexLayer()

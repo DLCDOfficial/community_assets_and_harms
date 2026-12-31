@@ -7,7 +7,8 @@ import {
   setIndicators,
   setRegion,
   toggleLayer,
-  setHexLayerOpacity
+  setHexLayerOpacity,
+  setupMapLayerList
 } from './mapHandler.js'
 
 import { createPlaceElements, createIndicatorElements, attachRadioListener } from './htmlHelpers.js'
@@ -17,6 +18,7 @@ import '@arcgis/map-components/components/arcgis-zoom'
 import '@arcgis/map-components/components/arcgis-legend'
 import '@arcgis/map-components/components/arcgis-search'
 import '@arcgis/map-components/components/arcgis-basemap-toggle'
+import "@arcgis/map-components/components/arcgis-layer-list";
 
 // Wait until DOM is fully loaded
 document.addEventListener('DOMContentLoaded', () => {
@@ -41,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ------------------ MAP ------------------
   initMapHandler(view)
+  setupMapLayerList(view);
 
   if (legendEl) {
     view.ui.add(legendEl, 'bottom-left')
